@@ -1,0 +1,41 @@
+{
+  "name": "verifiable-token-transparency",
+  "version": "0.1.0",
+  "description": "Public transparency endpoint schema and supply math helpers for token projects.",
+  "type": "module",
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "vitest run src/__tests__/verifiable-token-transparency.test.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "README.md",
+    "src/*.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Munity-Clubs/verifiable-token-transparency.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Munity-Clubs/verifiable-token-transparency/issues"
+  },
+  "homepage": "https://github.com/Munity-Clubs/verifiable-token-transparency#readme",
+  "license": "MIT",
+  "keywords": [
+    "token-transparency",
+    "circulating-supply",
+    "public-goods",
+    "solana",
+    "evm",
+    "grants"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.18 <23"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.5"
+  }
+}
