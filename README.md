@@ -1,4 +1,4 @@
-# verifiable-token-transparency
+# @munityclubs/verifiable-token-transparency
 
 Public transparency endpoint schema and supply math helpers for token projects.
 
@@ -8,7 +8,7 @@ exchanges, and grant programs can verify without private dashboard access.
 ## Install
 
 ```bash
-npm install verifiable-token-transparency
+npm install @munityclubs/verifiable-token-transparency
 ```
 
 ## Endpoint Pattern
@@ -39,7 +39,7 @@ import {
   normalizeStatsResponse,
   validateCirculatingSupplyResponse,
   validateTotalSupplyResponse,
-} from "verifiable-token-transparency";
+} from "@munityclubs/verifiable-token-transparency";
 
 const circulatingSupply = computeCirculatingSupply({
   totalSupply: 1_000_000_000,

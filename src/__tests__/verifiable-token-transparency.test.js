@@ -53,7 +53,7 @@ function statsFixture() {
   };
 }
 
-describe("verifiable-token-transparency", () => {
+describe("@munityclubs/verifiable-token-transparency", () => {
   it("computes circulating supply with an active hard lock", () => {
     expect(
       computeCirculatingSupply({

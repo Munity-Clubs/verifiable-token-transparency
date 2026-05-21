@@ -1,5 +1,5 @@
 {
-  "name": "verifiable-token-transparency",
+  "name": "@munityclubs/verifiable-token-transparency",
   "version": "0.1.0",
   "description": "Public transparency endpoint schema and supply math helpers for token projects.",
   "type": "module",
@@ -34,6 +34,9 @@
   "sideEffects": false,
   "engines": {
     "node": ">=18.18 <23"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "devDependencies": {
     "vitest": "^4.1.5"
