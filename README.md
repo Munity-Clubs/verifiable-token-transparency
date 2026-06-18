@@ -1,5 +1,10 @@
 # @munityclubs/verifiable-token-transparency
 
+[![npm version](https://img.shields.io/npm/v/@munityclubs/verifiable-token-transparency.svg?style=flat-square)](https://www.npmjs.com/package/@munityclubs/verifiable-token-transparency)
+[![License: MIT](https://img.shields.io/npm/l/@munityclubs/verifiable-token-transparency.svg?style=flat-square)](./LICENSE)
+[![Security Policy](https://img.shields.io/badge/security-policy-blue?style=flat-square)](./SECURITY.md)
+[![Handoff](https://img.shields.io/badge/handoff-doc-green?style=flat-square)](./HANDOFF.md)
+
 Public transparency endpoint schema and supply math helpers for token projects.
 
 Munity uses this pattern for public, no-auth endpoints that reviewers, wallets,
